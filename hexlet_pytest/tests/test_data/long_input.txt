@@ -1,0 +1,3 @@
+Functional programming > OOP?
+Картошка — это жизнь!
+map, filter, reduce — ♥
